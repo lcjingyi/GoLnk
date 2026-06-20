@@ -1,0 +1,22 @@
+# Build output
+build/bin
+frontend/dist
+
+# Dependencies
+frontend/node_modules
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Wails dev artifacts
+frontend/wailsjs/
+
+# Temp
+*.log
